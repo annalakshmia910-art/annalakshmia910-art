@@ -152,3 +152,9 @@ Practical projects involving data preprocessing, regression, classification and 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%"/>
 
 </div>
+
+<!-- GITPLUSE:START -->
+
+[![GitPluse Streak](https://gitpluse.vercel.app/api/streak-badge/annalakshmia910-art)](https://gitpluse.vercel.app/u/annalakshmia910-art)
+
+<!-- GITPLUSE:END -->
